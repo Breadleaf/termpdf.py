@@ -23,6 +23,8 @@
 						roman
 						pagelabels
 
+					] ++ [
+						pkgs.texlive.combined.scheme-small
 					];
 				};
 			}
